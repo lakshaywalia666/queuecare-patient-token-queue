@@ -21,3 +21,7 @@ config/
 exports/
 images/
 .vols/
+
+# Generated local queue data
+/clinic_qr.png
+/clinic_DB.db

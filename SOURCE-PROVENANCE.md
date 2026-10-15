@@ -1,1 +1,3 @@
-The original local Git history is retained privately in .portfolio-alignment/private-history. The published repository is a clean source import; the clinic database and old screenshots are excluded.
+# Source provenance
+
+This is a clean source import. The original clinic database, generated QR image, private configuration and old screenshots are excluded from the published history. Tests and screenshots for this portfolio use fictional records in a fresh local database.
